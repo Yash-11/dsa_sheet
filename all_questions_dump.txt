@@ -1,0 +1,231 @@
+=== arrays ===
+1. Two Sum
+2. Best Time to Buy and Sell Stock
+3. Move Zeroes
+4. Remove Duplicates from Sorted Array
+5. Find Missing Number in Array (1 to N)
+6. Find the Duplicate Number
+7. Merge Sorted Array
+8. Plus One
+9. Maximum Subarray (Kadane's Algorithm)
+10. Contains Duplicate
+11. 3Sum
+12. 4Sum
+13. Container With Most Water
+14. Product of Array Except Self
+15. Next Permutation
+16. Set Matrix Zeroes
+17. Rotate Image (90 degrees)
+18. Spiral Matrix
+19. Subarray Sum Equals K
+20. Sort Colors (Dutch National Flag)
+21. Majority Element
+22. Majority Element II (more than n/3 times)
+23. Maximum Product Subarray
+24. Longest Consecutive Sequence
+25. Pascal's Triangle
+26. Rotate Array by K places
+27. Rearrange Array Elements by Sign
+28. Leaders in an Array
+29. Stock Buy and Sell II (multiple transactions)
+30. Trapping Rain Water
+31. First Missing Positive
+32. Trapping Rain Water (two pointer / stack approach)
+33. Median of Two Sorted Arrays
+34. Smallest Positive Missing Number
+35. Count Inversions (merge sort based)
+36. Maximum of Minimum for Every Window Size
+37. Largest Rectangle in Histogram
+=== binary-search ===
+1. Binary Search on a sorted array
+2. Search Insert Position
+3. First and Last Position of Element in Sorted Array (Lower Bound & Upper Bound)
+4. Count occurrences of a number in a sorted array
+5. Square root of a number using binary search
+6. Valid Perfect Square
+7. Guess Number Higher or Lower
+8. Search in Rotated Sorted Array
+9. Search in Rotated Sorted Array II (with duplicates)
+10. Find Minimum in Rotated Sorted Array
+11. Find Minimum in Rotated Sorted Array II (with duplicates)
+12. Find Peak Element
+13. Single Element in a Sorted Array
+14. Koko Eating Bananas
+15. Minimum Number of Days to Make m Bouquets
+16. Find the Smallest Divisor Given a Threshold
+17. Capacity to Ship Packages Within D Days
+18. Aggressive Cows / Magnetic Balls (maximize minimum distance)
+19. Allocate Minimum Number of Pages (Book Allocation Problem)
+20. Split Array Largest Sum
+21. Painter's Partition Problem
+22. Search a 2D Matrix
+23. Search a 2D Matrix II
+24. Find Right Interval
+25. Time Based Key-Value Store
+26. Pow(x, n) using binary search
+27. Kth Missing Positive Number
+28. Find First Bad Version
+29. Arranging Coins
+30. Median of Two Sorted Arrays
+31. Kth Smallest Element in a Sorted Matrix
+32. Find in Mountain Array
+33. Nth Magical Number
+34. Minimize Max Distance to Gas Station
+35. Preimage Size of Factorial Zeroes Function
+36. Russian Doll Envelopes (LIS via binary search)
+37. Count of Smaller Numbers After Self
+38. Longest Increasing Subsequence (binary search + patience sorting approach)
+39. Minimum Speed to Arrive on Time
+40. Maximum Candies Allocated to K Children
+41. Minimum Time to Complete Trips
+42. Maximum Running Time of N Computers
+43. Minimum Limit of Balls in a Bag
+44. Maximum Value at a Given Index in a Bounded Array
+=== binary-search-trees ===
+1. Search in a BST
+2. Minimum / Maximum Element in BST
+3. Validate Binary Search Tree
+4. Lowest Common Ancestor of a BST
+5. Convert Sorted Array to BST
+6. Two Sum IV (BST input)
+7. Kth Smallest Element in a BST
+8. Kth Largest Element in a BST
+9. Inorder Successor in BST
+10. Inorder Predecessor in BST
+11. Floor and Ceil in a BST
+12. Delete Node in a BST
+13. Insert into a BST
+14. Construct BST from Preorder Traversal
+15. Binary Search Tree Iterator
+16. Recover Binary Search Tree (two nodes swapped)
+17. Trim a BST
+18. Largest BST Subtree in a Binary Tree
+19. Convert BST to Greater Tree
+20. Merge Two BSTs
+=== bit-manipulation ===
+1. Check if a number is odd or even using bits
+2. Swap two numbers without temp variable
+3. Check if Kth bit is set
+4. Count Set Bits (Brian Kernighan's Algorithm)
+5. Power of Two (check)
+6. Single Number (one element appears once, rest twice)
+7. Number of 1 Bits (Hamming Weight)
+8. Reverse Bits
+9. Missing Number (XOR approach)
+10. Single Number II (one element once, rest thrice)
+11. Single Number III (two elements appear once, rest twice)
+12. Subsets using Bitmask
+13. Counting Bits (for every number from 0 to n)
+14. Bitwise AND of Numbers Range
+15. Minimum Flips to Make a OR b Equal to c
+16. Find XOR of Numbers from L to R
+17. Divide Two Integers without multiplication/division
+18. Sum of Two Integers (without + operator)
+19. Maximum XOR of Two Numbers in an Array
+20. Count Total Set Bits from 1 to N
+=== dynamic-programming ===
+1. Climbing Stairs
+2. Fibonacci Number
+3. House Robber
+4. House Robber II (circular)
+5. Maximum Subarray (Kadane's)
+6. Decode Ways
+7. Coin Change (minimum coins)
+8. Coin Change II (count combinations)
+9. Perfect Squares
+10. Word Break
+11. Longest Increasing Subsequence
+12. Maximum Product Subarray
+13. Jump Game
+14. Jump Game II
+15. Unique Paths
+16. Unique Paths II (with obstacles)
+17. Minimum Path Sum
+18. Triangle (minimum path sum)
+19. Maximal Square
+20. Dungeon Game
+21. Cherry Pickup
+22. Cherry Pickup II
+23. Longest Common Subsequence
+24. Longest Palindromic Subsequence
+25. Shortest Common Supersequence
+26. Edit Distance
+27. Distinct Subsequences
+28. Interleaving String
+29. Longest Common Substring
+30. Minimum Insertions to Make String Palindrome
+31. Wildcard Matching
+32. Regular Expression Matching
+33. 0/1 Knapsack
+34. Unbounded Knapsack
+35. Subset Sum Problem
+36. Partition Equal Subset Sum
+37. Target Sum
+38. Ones and Zeroes
+39. Minimum Subset Sum Difference
+40. Count Subsets with Given Sum
+41. Matrix Chain Multiplication
+42. Palindrome Partitioning II (minimum cuts)
+43. Burst Balloons
+44. Minimum Cost to Cut a Stick
+45. Boolean Parenthesization
+46. Super Egg Drop
+47. Best Time to Buy and Sell Stock (one transaction)
+48. Best Time to Buy and Sell Stock II (unlimited transactions)
+49. Best Time to Buy and Sell Stock III (at most 2 transactions)
+50. Best Time to Buy and Sell Stock IV (at most K transactions)
+51. Best Time to Buy and Sell Stock with Cooldown
+52. Best Time to Buy and Sell Stock with Transaction Fee
+53. Maximum Path Sum in Binary Tree
+54. Diameter of Binary Tree
+55. Binary Tree Camera
+56. House Robber III (tree version)
+57. Longest Increasing Path in a Matrix
+58. Word Break II
+59. Largest Divisible Subset
+60. Number of Longest Increasing Subsequences
+61. Minimum Cost to Merge Stones
+62. Profit in Job Scheduling
+=== graphs ===
+1. Number of Islands
+2. Flood Fill
+3. Surrounded Regions
+4. Number of Enclaves
+5. Rotting Oranges
+6. Number of Provinces (connected components)
+7. Clone Graph
+8. Word Ladder
+9. Pacific Atlantic Water Flow
+10. 01 Matrix (nearest 0 for each cell)
+11. Detect Cycle in Undirected Graph (BFS / DFS)
+12. Detect Cycle in Directed Graph (DFS)
+13. Course Schedule (cycle detection)
+14. Course Schedule II (topological order)
+15. Topological Sort (BFS - Kahn's Algorithm)
+16. Topological Sort (DFS)
+17. Alien Dictionary (order of characters)
+18. Longest Path in a DAG
+19. Dijkstra's Algorithm
+20. Bellman-Ford Algorithm
+21. Floyd-Warshall Algorithm
+22. Cheapest Flights Within K Stops
+23. Network Delay Time
+24. Path with Minimum Effort
+25. Shortest Path in Binary Matrix
+26. Swim in Rising Water
+27. Implement Union-Find with Path Compression and Union by Rank
+28. Number of Connected Components
+29. Redundant Connection
+30. Accounts Merge
+31. Making a Large Island
+32. Most Stones Removed with Same Row or Column
+33. Kruskal's Algorithm
+34. Prim's Algorithm
+35. Min Cost to Connect All Points
+36. Bridges in Graph (Tarjan's Algorithm)
+37. Articulation Points
+38. Strongly Connected Components (Kosaraju's / Tarjan's)
+39. Bipartite Graph Check
+40. Word Ladder II
+41. Critical Connections in a Network
+42. Euler Path and Circuit
